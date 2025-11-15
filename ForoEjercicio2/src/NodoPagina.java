@@ -5,47 +5,46 @@
  */
 public class NodoPagina {
 
-    private Usuario url; 
-    private Usuario titulo;
-    private NodoPagina avanzar; 
-    private NodoPagina retroceder; 
+    private String url;
+    private String titulo;
+    private NodoPagina siguiente;
+    private NodoPagina anterior;
 
-public NodoPagina(Usuario url){
-    this.url= url;
-}
-
-    public Usuario getUrl() {
-        return url;
-    }
-
-    public void setUrl(Usuario url) {
+    public NodoPagina(String url, String titulo) {
         this.url = url;
-    }
-
-    public Usuario getTitulo() {
-        return titulo;
-    }
-
-    public void setTitulo(Usuario titulo) {
         this.titulo = titulo;
     }
 
-    public NodoPagina getAvanzar() {
-        return avanzar;
+    public String getUrl() {
+        return url;
     }
 
-    public void setAvanzar(NodoPagina avanzar) {
-        this.avanzar = avanzar;
+    public void setUrl(String url) {
+        this.url = url;
     }
 
-    public NodoPagina getRetroceder() {
-        return retroceder;
+    public String getTitulo() {
+        return titulo;
     }
 
-    public void setRetroceder(NodoPagina retroceder) {
-        this.retroceder = retroceder;
+    public void setTitulo(String titulo) {
+        this.titulo = titulo;
     }
 
-  
+    public NodoPagina getSiguiente() {
+        return siguiente;
+    }
+
+    public void setSiguiente(NodoPagina siguiente) {
+        this.siguiente = siguiente;
+    }
+
+    public NodoPagina getAnterior() {
+        return anterior;
+    }
+
+    public void setAnterior(NodoPagina anterior) {
+        this.anterior = anterior;
+    }
 }
 
