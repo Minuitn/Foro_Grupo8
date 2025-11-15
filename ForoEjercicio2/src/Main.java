@@ -1,7 +1,3 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
- */
 
 /**
  *
@@ -19,7 +15,7 @@ public class Main {
 
             opcion = Integer.parseInt(JOptionPane.showInputDialog(
                     "Hisrorial de navegacion \n"
-                    + "1. Visitar pagina\n"
+                    + "1. Visita pagina\n"
                     + "2. Retroceder\n"
                     + "3. Avanzar\n"
                     + "4. Mostrar historial\n"
